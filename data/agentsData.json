@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "agentName": "Alex Johnson",
+    "reviewSource": "Google",
+    "reviewType": "Positive",
+    "responses": 24,
+    "dateUpdated": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": 2,
+    "agentName": "Maria Garcia",
+    "reviewSource": "Facebook",
+    "reviewType": "Neutral",
+    "responses": 18,
+    "dateUpdated": "2024-01-14T14:20:00Z"
+  },
+  {
+    "id": 3,
+    "agentName": "David Chen",
+    "reviewSource": "Yelp",
+    "reviewType": "Negative",
+    "responses": 5,
+    "dateUpdated": "2024-01-13T09:15:00Z"
+  },
+  {
+    "id": 4,
+    "agentName": "Sarah Williams",
+    "reviewSource": "TripAdvisor",
+    "reviewType": "Positive",
+    "responses": 32,
+    "dateUpdated": "2024-01-12T16:45:00Z"
+  },
+  {
+    "id": 5,
+    "agentName": "Michael Brown",
+    "reviewSource": "Google",
+    "reviewType": "Positive",
+    "responses": 42,
+    "dateUpdated": "2024-01-11T11:10:00Z"
+  },
+  {
+    "id": 6,
+    "agentName": "Lisa Thompson",
+    "reviewSource": "Trustpilot",
+    "reviewType": "Negative",
+    "responses": 7,
+    "dateUpdated": "2024-01-10T08:45:00Z"
+  },
+  {
+    "id": 7,
+    "agentName": "James Wilson",
+    "reviewSource": "Facebook",
+    "reviewType": "Neutral",
+    "responses": 15,
+    "dateUpdated": "2024-01-09T13:20:00Z"
+  },
+  {
+    "id": 8,
+    "agentName": "Emma Davis",
+    "reviewSource": "Google",
+    "reviewType": "Positive",
+    "responses": 29,
+    "dateUpdated": "2024-01-08T15:30:00Z"
+  },
+  {
+    "id": 9,
+    "agentName": "Ryan Miller",
+    "reviewSource": "Yelp",
+    "reviewType": "Positive",
+    "responses": 36,
+    "dateUpdated": "2024-01-07T10:15:00Z"
+  },
+  {
+    "id": 10,
+    "agentName": "Olivia Taylor",
+    "reviewSource": "TripAdvisor",
+    "reviewType": "Neutral",
+    "responses": 12,
+    "dateUpdated": "2024-01-06T12:40:00Z"
+  } 
+]

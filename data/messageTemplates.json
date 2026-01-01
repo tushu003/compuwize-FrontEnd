@@ -1,0 +1,74 @@
+[
+  {
+    "no": 1,
+    "name": "Base",
+    "message": "Hi team, just wanted to follow up on the project deadline we discussed yesterday. I've completed my part and wanted to check if there are any blockers on your end.",
+    "status": "Default",
+    "action": "",
+     
+    "timestamp": "2024-03-15T10:30:00Z"
+  },
+  {
+    "no": 2,
+    "name": "Template 1",
+    "message": "The quarterly report is ready for review. I've attached the draft document with all the financial projections. Please provide feedback by Friday EOD.",
+    "status": "Inactive",
+    "action": "",
+   
+    "timestamp": "2024-03-14T14:45:00Z"
+  },
+  {
+    "no": 3,
+    "name": "Template 2",
+    "message": "Urgent: Server maintenance scheduled for tonight 2 AM to 4 AM. All services will be temporarily unavailable. Please save your work and log out before the maintenance window.",
+    "status": "Active",
+    "action": "",
+ 
+    "timestamp": "2024-03-15T09:15:00Z"
+  },
+  {
+    "no": 4,
+    "name": "Template 3",
+    "message": "Meeting notes from today's brainstorming session are now available. We identified three key areas for improvement and assigned action items. Great collaboration everyone!",
+    "status": "Inactive",
+    "action": "",
+    
+    "timestamp": "2024-03-13T16:20:00Z"
+  },
+  {
+    "no": 5,
+    "name": "Template 4",
+    "message": "Reminder: The annual company retreat registration closes this Friday. Please complete the survey with your activity preferences and dietary requirements.",
+    "status": "Inactive",
+    "action": "",
+   
+    "timestamp": "2024-03-15T11:00:00Z"
+  },
+  {
+    "no": 6,
+    "name": "Template 5",
+    "message": "New onboarding documentation has been updated with the latest HR policies. All team leaders should review section 3 regarding remote work guidelines.",
+    "status": "Active",
+    "action": "",
+ 
+    "timestamp": "2024-03-12T13:10:00Z"
+  },
+  {
+    "no": 7,
+    "name": "Template 6",
+    "message": "Client feedback on the prototype has been overwhelmingly positive! They've requested a few minor changes which I've documented in the attached feedback summary.",
+    "status": "Active",
+    "action": "",
+ 
+    "timestamp": "2024-03-14T17:30:00Z"
+  },
+  {
+    "no": 8,
+    "name": "Template 7",
+    "message": "IT Security Alert: Please ensure all your devices have the latest security patch installed. The IT department will be conducting compliance checks starting next Monday.",
+    "status": "Inactive",
+    "action": "",
+ 
+    "timestamp": "2024-03-15T08:45:00Z"
+  }
+]

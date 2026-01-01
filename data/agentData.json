@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "agentName": "Customer Support Bot",
+    "category": "Customer Service",
+    "reviewSource": "google",
+    "reviewType": "5 Star",
+    "responses": 12,
+    "dateUpdated": "2024-01-15T14:30:00",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "agentName": "Review Analyzer Pro",
+    "category": "Analytics",
+    "reviewSource": "facebook",
+    "reviewType": "4 Stars and Above",
+    "responses": 5,
+    "dateUpdated": "2024-01-14T09:15:00",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "agentName": "Sentiment AI",
+    "category": "Analysis",
+    "reviewSource": "yelp",
+    "reviewType": "3 Star and Above",
+    "responses": 3,
+    "dateUpdated": "2024-01-12T16:45:00",
+    "status": "inactive"
+  },
+  {
+    "id": 4,
+    "agentName": "Auto Responder",
+    "category": "Automation",
+    "reviewSource": "trustpilot",
+    "reviewType": "5 Star",
+    "responses": 7,
+    "dateUpdated": "2024-01-10T11:20:00",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "agentName": "Feedback Collector",
+    "category": "Collection",
+    "reviewSource": "website",
+    "reviewType": "4 Stars and Above",
+    "responses": 15,
+    "dateUpdated": "2024-01-08T13:10:00",
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "agentName": "Review Moderator",
+    "category": "Moderation",
+    "reviewSource": "google",
+    "reviewType": "5 Star",
+    "responses": 20,
+    "dateUpdated": "2024-01-05T10:45:00",
+    "status": "active"
+  },
+  {
+    "id": 7,
+    "agentName": "Social Media Bot",
+    "category": "Social Media",
+    "reviewSource": "facebook",
+    "reviewType": "3 Star and Above",
+    "responses": 8,
+    "dateUpdated": "2024-01-03T15:20:00",
+    "status": "inactive"
+  },
+  {
+    "id": 8,
+    "agentName": "AI Response Generator",
+    "category": "Generation",
+    "reviewSource": "yelp",
+    "reviewType": "4 Stars and Above",
+    "responses": 2,
+    "dateUpdated": "2024-01-01T09:30:00",
+    "status": "active"
+  },
+  {
+    "id": 9,
+    "agentName": "Rating Predictor",
+    "category": "Prediction",
+    "reviewSource": "trustpilot",
+    "reviewType": "5 Star",
+    "responses": 18,
+    "dateUpdated": "2023-12-28T14:15:00",
+    "status": "active"
+  },
+  {
+    "id": 10,
+    "agentName": "Review Summarizer",
+    "category": "Summarization",
+    "reviewSource": "website",
+    "reviewType": "4 Stars and Above",
+    "responses": 10,
+    "dateUpdated": "2023-12-25T11:00:00",
+    "status": "active"
+  }
+]
